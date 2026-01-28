@@ -1,7 +1,17 @@
-console.log('hello,world');
+let aPerson = { 
+		name: 'Jean',
+		age: 35,
+		gender: 'masculin',
+		interest: ['musique', 'Jeux videos'],
+};
 
-const a = 12;
-let b = 45;
+// on peut également déclarer et initialiser un objet de la façon suivante :
+// let aPerson= new Object();
+// aPerson.name = 'Jean';
+// aPerson.age = 35;
+// aPerson.gender = 'masculin';
+// aPerson.interest = ['musique', 'badminton'];
 
-b += a;
-console.log("a + b = " + b);
+aPerson.sayHello = function() {console.log('Bonjour ! Je suis ' + this.name + '.'); };
+
+aPerson.sayHello();
