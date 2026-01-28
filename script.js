@@ -1,9 +1,9 @@
-const operand = 12;
-const operand2 = 45;
+const a = 12;
+const b = 45;
 
-let result = operand + operand2;
+let result = a + b;
 
-console.log("resultat de" + operand + "+" + operand2 + "=" + result);
+console.log("a + b = " + result);
 
 let aPerson = { 
 		name: 'Jean',
